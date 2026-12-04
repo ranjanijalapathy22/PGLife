@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | PG Life</title>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fontawesome.com" rel="stylesheet" />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link href="css/common.css" rel="stylesheet" />
+    <link href="css/dashboard.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="header sticky-top">
+        <nav class="navbar navbar-expand-md navbar-light">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.png" />
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#my-navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="my-navbar">
+                <ul class="navbar-nav">
+                    <div class='nav-name'>
+                        Hi, Aditya Sood
+                    </div>
+                    <li class="nav-item">
+                        <a class="nav-link" href="dashboard.html">
+                            <i class="fas fa-user"></i>Dashboard
+                        </a>
+                    </li>
+                    <div class="nav-vl"></div>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="fas fa-sign-out-alt"></i>Logout
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div id="loading"></div>
+
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb py-2">
+            <li class="breadcrumb-item">
+                <a href="index.html">Home</a>
+            </li>
+            <li class="breadcrumb-item active" aria-current="page">
+                Dashboard
+            </li>
+        </ol>
+    </nav>
+
+    <div class="my-profile page-container">
+        <h1>My Profile</h1>
+        <div class="row">
+            <div class="col-md-3 profile-img-container">
+                <i class="fas fa-user profile-img"></i>
+            </div>
+            <div class="col-md-9">
+                <div class="row no-gutters justify-content-between align-items-end">
+                    <div class="profile">
+                        <div class="name">Aditya Sood</div>
+                        <div class="email">aditya@gmail.com</div>
+                        <div class="phone">9876543210</div>
+                        <div class="college">Internshala</div>
+                    </div>
+
+                    <div class="edit-profile">Edit Profile</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="my-interested-properties">
+        <div class="page-container">
+            <h1>My Interested Properties</h1>
+
+            <div class="property-card property-id-1 row">
+                <div class="image-container col-md-4">
+                    <img src="img/properties/1/eace7b9114fd6046.jpg" />
+                </div>
+                <div class="content-container col-md-8">
+                    <div class="row no-gutters justify-content-between">
+                        <div class="star-container" title="4.8">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="interested-container">
+                            <i class="is-interested-image fas fa-heart" property_id="1"></i>
+                        </div>
+                    </div>
+                    <div class="detail-container">
+                        <div class="property-name">Ganpati Paying Guest</div>
+                        <div class="property-address">Police Beat, Sainath Complex, Besides, SV Rd, Daulat Nagar,
+                            Borivali East, Mumbai - 400066</div>
+                        <div class="property-gender">
+                            <img src="img/unisex.png">
+                        </div>
+                    </div>
+                    <div class="row no-gutters">
+                        <div class="rent-container col-6">
+                            <div class="rent">₹ 8,500/-</div>
+                            <div class="rent-unit">per month</div>
+                        </div>
+                        <div class="button-container col-6">
+                            <a href="property_detail.html" class="btn btn-primary">View</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="property-card property-id-2 row">
+                <div class="image-container col-md-4">
+                    <img src="img/properties/1/1d4f0757fdb86d5f.jpg" />
+                </div>
+                <div class="content-container col-md-8">
+                    <div class="row no-gutters justify-content-between">
+                        <div class="star-container" title="4.5">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="interested-container">
+                            <i class="is-interested-image fas fa-heart" property_id="2"></i>
+                        </div>
+                    </div>
+                    <div class="detail-container">
+                        <div class="property-name">Navkar Paying Guest</div>
+                        <div class="property-address">44, Juhu Scheme, Juhu, Mumbai, Maharashtra 400058</div>
+                        <div class="property-gender">
+                            <img src="img/male.png">
+                        </div>
+                    </div>
+                    <div class="row no-gutters">
+                        <div class="rent-container col-6">
+                            <div class="rent">₹ 9,500/-</div>
+                            <div class="rent-unit">per month</div>
+                        </div>
+                        <div class="button-container col-6">
+                            <a href="property_detail.html" class="btn btn-primary">View</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="page-container footer-container">
+            <div class="footer-cities">
+                <div class="footer-city">
+                    <a href="property_list.html?city=Delhi">PG in Delhi</a>
+                </div>
+                <div class="footer-city">
+                    <a href="property_list.html?city=Mumbai">PG in Mumbai</a>
+                </div>
+                <div class="footer-city">
+                    <a href="property_list.html?city=Bengaluru">PG in Bangalore</a>
+                </div>
+                <div class="footer-city">
+                    <a href="property_list.html?city=Hyderabad">PG in Hyderabad</a>
+                </div>
+            </div>
+            <div class="footer-copyright">©️ 2020 Copyright PG Life </div>
+        </div>
+    </div>
+    <!-- Edit Profile Modal -->
+    <div class="modal fade" id="edit-profile-modal" tabindex="-1" role="dialog" aria-labelledby="edit-profile-heading"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="edit-profile-heading">Edit Profile</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="edit-profile-form">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" class="form-control" id="edit-name" value="Aditya Sood" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" class="form-control" id="edit-email" value="aditya@gmail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="text" class="form-control" id="edit-phone" value="9876543210" maxlength="10"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label>College Name</label>
+                            <input type="text" class="form-control" id="edit-college" value="Internshala" required>
+                        </div>
+                        <button type="submit" class="btn btn-block btn-primary">Save Changes</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        const editBtn = document.querySelector(".edit-profile");
+        const modal = document.getElementById("edit-profile-modal");
+        const closeBtn = modal.querySelector(".close");
+
+        // Open modal when Edit Profile is clicked
+        editBtn.addEventListener("click", function () {
+            modal.style.display = "block";
+            modal.classList.add("show");
+            modal.style.backgroundColor = "rgba(0, 0, 0, 0.5)";
+        });
+
+        // Close modal when X is clicked
+        closeBtn.addEventListener("click", function () {
+            modal.style.display = "none";
+            modal.classList.remove("show");
+        });
+
+        // Update profile and close modal when Save Changes is clicked
+        document.getElementById("edit-profile-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const newName = document.getElementById("edit-name").value;
+            document.querySelector(".profile .name").innerText = newName;
+            document.querySelector(".nav-name").innerText = "Hi, " + newName;
+            document.querySelector(".profile .email").innerText = document.getElementById("edit-email").value;
+            document.querySelector(".profile .phone").innerText = document.getElementById("edit-phone").value;
+            document.querySelector(".profile .college").innerText = document.getElementById("edit-college").value;
+            modal.style.display = "none";
+            modal.classList.remove("show");
+        });
+
+        // Remove property card when heart icon is clicked
+        document.querySelectorAll(".is-interested-image").forEach(function (heart) {
+            heart.addEventListener("click", function () {
+                const card = this.closest(".property-card");
+                if (card) {
+                    card.remove();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
