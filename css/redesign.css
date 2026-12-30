@@ -35,3 +35,5 @@ h1,h2,h3{font-weight:800;letter-spacing:-.5px}
 .rise{opacity:0;transform:translateY(30px);transition:opacity .6s,transform .6s}
 .rise.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rise{opacity:1;transform:none}}
+.property-gender img{height:36px;width:auto}
+.property-card .image-container img{max-height:320px}
